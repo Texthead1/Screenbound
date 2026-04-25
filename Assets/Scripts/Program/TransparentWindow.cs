@@ -133,7 +133,7 @@ public class TransparentWindow : MonoBehaviour
             try
             {
                 colorPickerTexture.ReadPixels(new Rect(mousePos, Vector2.one), 0, 0);
-                Color pixel = colorPickerTexture.GetPixel(0, 0)
+                Color pixel = colorPickerTexture.GetPixel(0, 0);
                 isOnOpaquePixel = pixel.a >= opaqueThreshold;
                 return;
             }
