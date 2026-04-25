@@ -1,0 +1,5 @@
+version = 0.1
+name = Sonic
+palette = 202480, 4848A8, 686CC8, 9090F0
+super0 = E0E000, E0E040, E0E080, E0E0C0
+super1 = E0E080, E0E0E0, E0E0E0, E0E0E0
